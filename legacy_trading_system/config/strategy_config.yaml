@@ -1,0 +1,3 @@
+strategy_name: external_signal_baseline
+signal_model: external_signal_placeholder
+target_notional: 50000

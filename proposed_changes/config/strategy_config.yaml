@@ -1,0 +1,7 @@
+strategy_name: lobster_imbalance_v1
+signal_model: order_book_imbalance
+signal_threshold: 0.20
+target_notional: 50000
+required_controls:
+  - post_trade_single_name_exposure
+  - post_trade_sector_exposure

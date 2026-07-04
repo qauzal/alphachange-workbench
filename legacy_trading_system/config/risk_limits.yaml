@@ -1,0 +1,5 @@
+max_order_notional: 100000
+max_single_name_exposure: 0.15
+# Missing in legacy version:
+# max_sector_exposure
+# post_trade_exposure_check
